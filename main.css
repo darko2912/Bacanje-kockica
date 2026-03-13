@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 30px auto 0;
+    border: 1px solid #333;
+    width: 1200px;
+    height: 800px;
+    border-radius: 10px;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+#replay {
+    display: none;
+    margin: 0 auto 30px;
+    border: 1px solid #f90;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #f90;
+    width: 1200px;
+    height: 60px;
+    border-radius: 10px;
+    padding: 0;
+}
+
+#pocniBtn {
+    display: block;
+    margin: auto;
+    width: 150px;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%, -50%);
+}
+
+#game {
+    display: none;
+}
+
+.game-wrapper {
+    position: relative;
+}
+
+#round {
+    position: absolute;
+    top: 10px;
+    left: 300px;
+    width: 50px;
+    height: 50px;
+    display: none;
+    text-align: center;
+    justify-content: center;
+    background: #ff2a2a;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0);
+    background: linear-gradient(145deg, #ff3b3b, #b30000);
+}
+
+#result {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    border-bottom: 1px solid #333;
+    color: black;
+}
+
+#result p {
+    position: absolute;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%, -50%);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.col-1-2 {
+    float: left;
+    width: 50%;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.flex {
+    display: flex;
+    align-items: stretch;
+    height: 739px;
+}
+
+#player1 {
+    position: relative;
+    border-right: 1px solid #333;
+}
+
+#player2 {
+    position: relative;
+}
+
+#player1Name,
+#player2Name {
+    color: black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#kockica1,
+#kockica2 {
+    color: black;
+    font-size: 150px;
+    text-align: center;
+    font-weight: bold;
+    padding: 120px 0;
+}
+
+#player1Btn,
+#player2Btn {
+    position: absolute;
+    right: 50%;
+    transform: translateX(50%);
+    font-weight: bold;
+}
+
+#player1Btn:hover,
+#player2Btn:hover {
+    background-color: #f90;
+    border: #f90;
+}
+
+.next-play1,
+.next-play2 {
+    margin: 0;
+    position: absolute;
+    top: 100%;
+    right: 50%;
+    transform: translate(60px, -50px);
+    color: tomato;
+}
